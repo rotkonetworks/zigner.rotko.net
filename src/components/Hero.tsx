@@ -1,5 +1,4 @@
-const RELEASE = "https://github.com/rotkonetworks/zigner/releases/latest";
-const EXTENSION = "https://github.com/rotkonetworks/zafu/releases/latest";
+import { RELEASE, EXTENSION } from "../data";
 
 export default function Hero() {
   return (
@@ -13,18 +12,12 @@ export default function Hero() {
         zcash, and other networks. keys never leave the device.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a
-          href={RELEASE}
-          class="inline-flex items-center gap-2 bg-gold text-bg font-semibold text-sm px-6 py-3 rounded hover:opacity-90 transition-opacity"
-        >
-          <div class="i-carbon-download text-lg" />
+        <a href={RELEASE} class="btn-primary">
+          <span class="i-carbon-download text-lg" />
           download APK
         </a>
-        <a
-          href={EXTENSION}
-          class="inline-flex items-center gap-2 border border-gold text-gold text-sm px-6 py-3 rounded hover:bg-gold/10 transition-colors"
-        >
-          <div class="i-carbon-extension text-lg" />
+        <a href={EXTENSION} class="btn-outline">
+          <span class="i-carbon-extension text-lg" />
           zafu extension
         </a>
       </div>

@@ -16,7 +16,7 @@ export default function Footer() {
           >
             github
           </a>
-          <span>GPL-3.0</span>
+          <span>zigner: GPL-3.0 · zafu: MIT</span>
         </div>
       </div>
     </footer>

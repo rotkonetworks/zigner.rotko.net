@@ -32,6 +32,9 @@ export default defineConfig({
   shortcuts: {
     "section-container": "max-w-5xl mx-auto px-6",
     "gold-link": "text-gold hover:underline transition-colors",
-    "card": "bg-surface border border-border rounded-lg p-6",
+    "card": "bg-surface border border-border p-6 shadow-[2px_2px_0_0_#2a2a35]",
+    "btn": "inline-flex items-center gap-2 text-sm px-6 py-3 shadow-[2px_2px_0_0_#2a2a35] hover:shadow-none hover:translate-x-0.5 hover:translate-y-0.5 transition-all",
+    "btn-primary": "btn bg-gold text-bg font-semibold",
+    "btn-outline": "btn border border-gold text-gold shadow-[2px_2px_0_0_#f4a31e]",
   },
 });
